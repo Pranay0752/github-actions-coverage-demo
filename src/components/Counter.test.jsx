@@ -5,18 +5,18 @@ import Counter from './Counter';
 describe('Counter component', () => {
   it('renders the initial count', () => {
     render(<Counter initialCount={5} />);
-    expect(screen.getByText('Counter: 5')).toBeInTheDocument();
+    expect(screen.getByText('Counter demo: 5')).toBeInTheDocument();
   });
 
   it('increments the count', () => {
     render(<Counter initialCount={0} />);
     fireEvent.click(screen.getByText('Increment'));
-    expect(screen.getByText('Counter: 1')).toBeInTheDocument();
+    expect(screen.getByText('Counter demo: 1')).toBeInTheDocument();
   });
 
   it('decrements the count', () => {
     render(<Counter initialCount={5} />);
     fireEvent.click(screen.getByText('Decrement'));
-    expect(screen.getByText('Counter: 4')).toBeInTheDocument();
+    expect(screen.getByText('Counter demo: 4')).toBeInTheDocument();
   });
 });
