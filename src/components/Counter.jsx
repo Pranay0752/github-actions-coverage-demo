@@ -5,7 +5,7 @@ function Counter({ initialCount = 0 }) {
 
   return (
     <div>
-      <h2>Counter: {count}</h2>
+      <h2>Counter demo: {count}</h2>
       <button onClick={() => setCount(count + 1)}>Increment</button>
       <button onClick={() => setCount(count - 1)}>Decrement</button>
     </div>
